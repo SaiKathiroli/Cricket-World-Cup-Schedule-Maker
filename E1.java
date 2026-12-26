@@ -6,6 +6,7 @@ public class E1
     static int count = 0;
 
    static List<String> shuffl = new ArrayList<>();
+    
     public static void schedule(String[] teams)
     {
         if(teams.length == 1) return;
